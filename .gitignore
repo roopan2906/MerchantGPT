@@ -1,0 +1,35 @@
+# Environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Sensitive data storage (databases, uploaded identity documents, audit logs, reports)
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.jsonl
+backend/uploads/*
+backend/reports/*
+!backend/data/.gitkeep
+!backend/uploads/.gitkeep
+!backend/reports/.gitkeep
+
+# Streamlit
+.streamlit/secrets.toml
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
